@@ -3,6 +3,7 @@
 ##  Overview
 
 This project demonstrates an **end-to-end data engineering pipeline** built using **Delta Live Tables (DLT)** to detect fraudulent activities in a fintech system.
+All tables across Bronze, Silver, and Gold layers are built using **Delta Lake format**, ensuring ACID transactions, scalability, and reliable incremental processing.
 
 The pipeline follows the **Medallion Architecture**:
 
